@@ -131,6 +131,6 @@ If there were issues with a plugin last time it was scanned, simply re-scanning 
 
 ***
 
-HQStreamer2 looks like this once it's working.
+The HQStreamer2 VST3 or AU plugins look like this once they're working.
 
 ![Windows install image](https://github.com/sauraen/HQStreamer2/raw/master/Data/wiki/windows/18.PNG)
