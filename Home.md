@@ -1,1 +1,1 @@
-Welcome to the HQStreamer2 wiki!
+Some basic documentation is provided, please click on the links to the right.
