@@ -100,6 +100,6 @@ If there were issues with a plugin last time it was scanned (for example, if the
 
 ***
 
-HQStreamer2 looks like this once it's working.
+The HQStreamer2 VST3 plugin looks like this once it's working.
 
 ![Windows install image](https://github.com/sauraen/HQStreamer2/raw/master/Data/wiki/windows/18.PNG)
