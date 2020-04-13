@@ -6,7 +6,7 @@ From the [main HQStreamer2 GitHub page](https://github.com/sauraen/HQStreamer), 
 
 ***
 
-Click the `mac_x64` folder.
+Click the `macos_x64` folder.
 
 ![Mac install image](https://github.com/sauraen/HQStreamer2/raw/master/Data/wiki/mac/2.png)
 
