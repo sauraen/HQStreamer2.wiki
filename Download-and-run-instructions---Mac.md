@@ -49,6 +49,8 @@ The HQStreamer2 standalone app looks like this when it's working correctly.
 
 ![Windows install image](https://github.com/sauraen/HQStreamer2/raw/master/Data/wiki/windows/11.PNG)
 
+[Click here](https://github.com/sauraen/HQStreamer2/wiki/Connection-instructions-for-client) to continue to the instructions for how to join a session as a client.
+
 ### InstallForSystem:
 
 Right-click or Ctrl-click on InstallForSystem and choose Open.
@@ -81,6 +83,8 @@ The HQStreamer2 standalone app looks like this when it's working correctly.
 
 ![Windows install image](https://github.com/sauraen/HQStreamer2/raw/master/Data/wiki/windows/11.PNG)
 
+[Click here](https://github.com/sauraen/HQStreamer2/wiki/Connection-instructions-for-client) to continue to the instructions for how to join a session as a client.
+
 ### InstallForUser:
 
 Right-click or Ctrl-click on InstallForUser and choose Open.
@@ -106,6 +110,8 @@ You will find the HQStreamer2 standalone app in your user's personal Application
 The HQStreamer2 standalone app looks like this when it's working correctly.
 
 ![Windows install image](https://github.com/sauraen/HQStreamer2/raw/master/Data/wiki/windows/11.PNG)
+
+[Click here](https://github.com/sauraen/HQStreamer2/wiki/Connection-instructions-for-client) to continue to the instructions for how to join a session as a client.
 
 # Plugin use
 
@@ -134,3 +140,5 @@ If there were issues with a plugin last time it was scanned, simply re-scanning 
 The HQStreamer2 VST3 or AU plugins look like this once they're working.
 
 ![Windows install image](https://github.com/sauraen/HQStreamer2/raw/master/Data/wiki/windows/18.PNG)
+
+[Click here](https://github.com/sauraen/HQStreamer2/wiki/Connection-instructions-for-client) to continue to the instructions for how to join a session as a client.
