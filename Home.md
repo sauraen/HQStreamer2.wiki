@@ -1,1 +1,1 @@
-Some basic documentation is provided, please click on the links to the right.
+Some basic documentation is provided, please click on the links under "Pages" to the right.
