@@ -58,9 +58,7 @@ HQStreamer2 looks like this once it's working.
 
 ![Windows install image](https://github.com/sauraen/HQStreamer2/raw/master/Data/wiki/windows/11.PNG)
 
-***
-
-[Click here](https://example.com) to continue to the use tutorial, or continue below to see how to install the VST3 plugin.
+[Click here](https://github.com/sauraen/HQStreamer2/wiki/Connection-instructions-for-client) to continue to the instructions for how to join a session as a client.
 
 # VST3 plugin installation - Windows
 
@@ -103,3 +101,5 @@ If there were issues with a plugin last time it was scanned (for example, if the
 The HQStreamer2 VST3 plugin looks like this once it's working.
 
 ![Windows install image](https://github.com/sauraen/HQStreamer2/raw/master/Data/wiki/windows/18.PNG)
+
+[Click here](https://github.com/sauraen/HQStreamer2/wiki/Connection-instructions-for-client) to continue to the instructions for how to join a session as a client.
